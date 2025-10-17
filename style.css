@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    font-family: "Rubik", sans-serif;
+    width: 1180px;
+    height: 100vh;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 40px;
+    margin-top: 32px;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+.sign{
+    
+}
+.signImg{
+    width: 36.12px;
+    height: 36px;
+}
+.logoText{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0;
+    margin-left: 12px;
+}
+.search{
+    display: flex;
+    align-items: center;
+    width: 402px;
+    height: 25px;
+}
+.find{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5px;
+}
+.findText{
+    width: 320px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0;
+    border:0;
+}
+.findLine{
+    margin-top: 5px;
+    border: 1px solid black;
+}
+.searchBtn{
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #E5261E;
+    text-decoration: none;
+}
+.authBtn{
+    width: 113px;
+    height: 38px;
+    color: white;
+    background-color: #E5261E;
+    border: 0;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.news{
+    display: flex;
+    flex-direction: row;
+    width: 1180px;
+}
+.newsConts{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.news .box{
+    width: 280px;
+}
+.news .img{
+    display: flex;
+    width: 280px;
+    height: 370px;
+    border-radius: 8px;
+}
+.box p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+.hollywoodImg{
+    z-index: 1;
+    opacity: 80%;
+}
+.hollyText{
+    z-index: 2;
+    width: 280px;
+    position: absolute;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0;
+    color: white;
+}
